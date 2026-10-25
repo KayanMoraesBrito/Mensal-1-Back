@@ -8,5 +8,7 @@ public record ProductDTO(
         String category,
         String size,
         BigDecimal price,
-        Integer stock
+        Integer stock,
+        String description,
+        String imageUrl
 ) {}

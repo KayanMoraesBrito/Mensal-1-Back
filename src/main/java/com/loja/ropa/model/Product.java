@@ -24,6 +24,12 @@ public class Product {
 
     private String size;
 
+    @Column(length = 1000)
+    private String description;
+
+    @Column(name = "image_url", length = 2048)
+    private String imageUrl;
+
     @Column(nullable = false)
     private BigDecimal price;
 
